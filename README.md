@@ -104,7 +104,7 @@ Example:
 
 ```text
 sorted/
-└── 131-05238774/
+└── 123-12345678/
     └── original_file_page1.pdf
 ```
 
@@ -125,10 +125,10 @@ The scanner looks for AWB numbers using approved airline prefixes configured in 
 Supported examples include:
 
 ```text
-131-05238774
-131 0523 8774
-AWB 131-0523-8774
-A.W.B. 131 0523 8774
+123-12345678
+123 1234 5678
+AWB 123-1234-5678
+A.W.B. 123 1234 5678
 ```
 
 If a page contains more than one AWB number, the scanner uses the first match found in the OCR text.
