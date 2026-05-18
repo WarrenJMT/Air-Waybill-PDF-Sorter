@@ -1,0 +1,4 @@
+paddleocr
+pdf2image
+Pillow
+tqdm

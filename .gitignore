@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+paddle_env/
+
+# Local databases and generated OCR artifacts
+*.db
+output/*
+!output/.gitkeep
+sorted/*
+!sorted/.gitkeep
+temp_*.png
+temp_page.png
+general_*.png
+
+# Input PDFs are local working files, not repository source
+pdfs/*
+!pdfs/.gitkeep
+pdfsss/
+
+# Large third-party binaries and vendored dependencies
+poppler-*/
+Tesseract-OCR/
+paddleocr-*/
+python_poppler-*/
+*.whl
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
